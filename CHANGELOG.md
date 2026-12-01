@@ -1,3 +1,17 @@
+## 2026-12-01
+
+fix: VO2max and endurance score now match Garmin Connect (daily, precise)
+
+- VO2max: get_max_metrics(day) -> precise value per date (43.4, not the
+  integer per-activity 42); activity-based values only as a bootstrap fallback
+- Endurance score: single-day get_endurance_score per date instead of weekly
+  group averages with shifting keys; legacy rows are removed once daily rows exist
+- New daily metric calories_active (active/total/BMR/resting-in-session kcal)
+- PRECISE_BACKFILL_DAYS fills history; the last max(HRV_BACKFILL_DAYS, 7) days are
+  re-read on every run
+
+---
+
 ## 2026-11-22 18:46:00
 
 feat: Garmin-style activity detail charts from per-sample streams

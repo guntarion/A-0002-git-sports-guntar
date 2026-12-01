@@ -6,10 +6,12 @@ activity pipeline):
 
 1. Running Economy — computed locally from site/activities.json.
 2. Garmin performance metrics — VO2max history, endurance score, hill score,
-   race predictions, HRV, body weight. Verified available on this account;
-   `get_max_metrics` returns empty, so VO2max history is reconstructed from the
-   per-activity vo2_max values instead, with the current value taken from
-   get_training_status.
+   race predictions, HRV, body weight.
+   VO2max and endurance score are stored as DAILY values, the same numbers
+   Garmin Connect shows: `get_max_metrics(day)` gives the precise VO2max
+   (e.g. 43.4), `get_endurance_score(day, day)` gives that day's score. The old
+   approach (integer per-activity vo2_max, weekly endurance averages keyed by
+   shifting dates) lagged Garmin Connect by about 1 point / 6 days.
 
 Requires DATABASE_URL. Garmin calls additionally need a token store.
 """
@@ -177,9 +179,113 @@ def sync_derived_metrics(conn, config: Dict[str, Any]) -> Dict[str, int]:
     return counts
 
 
-def sync_garmin_metrics(conn, client, hrv_days: int = 0) -> Dict[str, int]:
+# ── Daily, precise series (VO2max, endurance score) ────────────────────────────
+def _fetch_vo2max_day(conn, client, day: str) -> bool:
+    """Precise VO2max for one date. Garmin returns [] on days without an update."""
+    mm = client.get_max_metrics(day) or []
+    gen = ((mm[0] if mm else None) or {}).get("generic") or {}
+    val = gen.get("vo2MaxPreciseValue") or gen.get("vo2MaxValue")
+    if not val:
+        return False
+    _put(conn, "vo2max", gen.get("calendarDate") or day, val, gen)
+    return True
+
+
+def _fetch_endurance_day(conn, client, day: str) -> bool:
+    """Endurance score of one date (a single-day range returns that day's DTO;
+    a long range would return weekly averages instead)."""
+    es = client.get_endurance_score(day, day) or {}
+    dto = es.get("enduranceScoreDTO") or {}
+    score = dto.get("overallScore")
+    if score is None:
+        return False
+    _put(conn, "endurance_score", dto.get("calendarDate") or day, score, {
+        "daily": True,
+        "classification": dto.get("classification"),
+        "feedbackPhrase": dto.get("feedbackPhrase"),
+    })
+    return True
+
+
+def _fetch_calories_day(conn, client, day: str) -> bool:
+    """Daily energy from the Garmin day summary. `value` = active kcal; the
+    rest sits in extra. `resting_from_activity` is the BMR share burned while a
+    recorded session ran (Garmin already counts it inside that session's kcal)."""
+    r = client.get_user_summary(day) or {}
+    active = r.get("activeKilocalories")
+    total = r.get("totalKilocalories")
+    if active is None or total is None:
+        return False
+    _put(conn, "calories_active", day, active, {
+        "total": total,
+        "bmr": r.get("bmrKilocalories"),
+        "resting_from_activity": r.get("restingCaloriesFromActivity"),
+        "steps": r.get("totalSteps"),
+    })
+    return True
+
+
+def _sync_daily_series(conn, client, metric: str, marker: str, fetch, recent: int,
+                       backfill: int, counts: Dict[str, int]) -> None:
+    """Keep a per-day series current. The last `recent` days are always re-read
+    (Garmin revises recent values); `backfill` > 0 additionally fills every day
+    in that span not yet stored in the daily form (marker = jsonb key that only
+    daily rows carry). One request per day, so the depth stays modest."""
+    today = date.today()
+    with conn, conn.cursor() as cur:
+        cur.execute(f"SELECT date FROM performance_metrics WHERE metric=%s AND extra ? %s",
+                    (metric, marker))
+        have = {r[0].isoformat() for r in cur.fetchall()}
+    wanted = [(today - timedelta(days=i)).isoformat() for i in range(max(recent, backfill))]
+    todo = [d for i, d in enumerate(wanted) if i < recent or d not in have]
+    if len(todo) > recent:
+        print(f"  {metric} daily backfill: {len(todo)} days to fetch ({len(have)} stored)")
+    misses = 0
+    for n, day in enumerate(todo, 1):
+        try:
+            # Days without an update write nothing; a long idle stretch gets the
+            # connection dropped by pgbouncer, so ping it every iteration.
+            with conn, conn.cursor() as cur:
+                cur.execute("SELECT 1")
+            if fetch(conn, client, day):
+                counts[metric] = counts.get(metric, 0) + 1
+            misses = 0
+            time.sleep(1.0)
+        except Exception as exc:
+            misses += 1
+            print(f"  {metric} {day} failed ({misses}): {exc}", file=sys.stderr)
+            if misses >= 5:
+                print(f"  too many consecutive {metric} failures; stopping early.", file=sys.stderr)
+                return
+            time.sleep(5 * misses)
+        if n % 25 == 0:
+            print(f"  {metric} progress: {n}/{len(todo)}")
+
+
+def _drop_legacy_rows(conn, metric: str, marker: str, min_new: int) -> int:
+    """Remove rows written by the old approach once enough daily rows exist, so
+    the series is never a mix of two definitions."""
+    with conn, conn.cursor() as cur:
+        cur.execute("SELECT count(*) FROM performance_metrics WHERE metric=%s AND extra ? %s",
+                    (metric, marker))
+        if cur.fetchone()[0] < min_new:
+            return 0
+        cur.execute("DELETE FROM performance_metrics WHERE metric=%s AND (extra IS NULL OR NOT extra ? %s)",
+                    (metric, marker))
+        return cur.rowcount
+
+
+def _has_precise_vo2max(conn) -> bool:
+    with conn, conn.cursor() as cur:
+        cur.execute("SELECT 1 FROM performance_metrics WHERE metric='vo2max' "
+                    "AND extra ? 'vo2MaxPreciseValue' LIMIT 1")
+        return cur.fetchone() is not None
+
+
+def sync_garmin_metrics(conn, client, hrv_days: int = 0, precise_days: int = 0) -> Dict[str, int]:
     """Pull performance metrics. hrv_days>0 backfills that many days of HRV
-    (one request per day — Garmin rate limits, so keep it modest)."""
+    (one request per day — Garmin rate limits, so keep it modest).
+    precise_days>0 backfills that many days of daily VO2max / endurance score / calories."""
     counts: Dict[str, int] = {}
     today = date.today()
     d_today = today.isoformat()
@@ -188,21 +294,35 @@ def sync_garmin_metrics(conn, client, hrv_days: int = 0) -> Dict[str, int]:
     def bump(k, n=1):
         counts[k] = counts.get(k, 0) + n
 
-    # VO2max history from per-activity values (get_max_metrics is empty here).
+    # Fallback only: per-activity vo2_max is an integer that trails Garmin
+    # Connect by ~1 point, so it is used solely while no precise daily value has
+    # ever been stored (e.g. first run without a Garmin login).
     try:
-        data = read_json(ACTIVITIES_PATH) or {}
-        seen = {}
-        for a in (data.get("activities") or []):
-            if a.get("vo2_max") and a.get("date"):
-                seen[a["date"]] = a["vo2_max"]  # last write per day wins
-        for day, val in sorted(seen.items()):
-            _put(conn, "vo2max", day, val)
-            bump("vo2max")
+        if not _has_precise_vo2max(conn):
+            data = read_json(ACTIVITIES_PATH) or {}
+            seen = {}
+            for a in (data.get("activities") or []):
+                if a.get("vo2_max") and a.get("date"):
+                    seen[a["date"]] = a["vo2_max"]  # last write per day wins
+            for day, val in sorted(seen.items()):
+                _put(conn, "vo2max", day, val)
+                bump("vo2max")
     except Exception as exc:
-        print(f"  vo2max history failed: {exc}", file=sys.stderr)
+        print(f"  vo2max fallback failed: {exc}", file=sys.stderr)
 
     if client is None:
         return counts
+
+    recent_days = max(hrv_days, 7)
+    _sync_daily_series(conn, client, "vo2max", "vo2MaxPreciseValue", _fetch_vo2max_day,
+                       recent_days, precise_days, counts)
+    gone = _drop_legacy_rows(conn, "vo2max", "vo2MaxPreciseValue", 20)
+    if gone:
+        print(f"  vo2max: removed {gone} legacy integer rows")
+
+    # Daily energy (active / total / BMR) — drives the app's calorie card.
+    _sync_daily_series(conn, client, "calories_active", "total", _fetch_calories_day,
+                       recent_days, precise_days, counts)
 
     # Current VO2max + training status
     try:
@@ -221,17 +341,15 @@ def sync_garmin_metrics(conn, client, hrv_days: int = 0) -> Dict[str, int]:
     except Exception as exc:
         print(f"  training_status failed: {exc}", file=sys.stderr)
 
-    # Endurance score — weekly groups across the last year
-    try:
-        es = client.get_endurance_score(d_year, d_today)
-        for week, grp in sorted((es or {}).get("groupMap", {}).items()):
-            avg = (grp or {}).get("groupAverage")
-            if avg is not None:
-                _put(conn, "endurance_score", week, avg, {"max": grp.get("groupMax")})
-                bump("endurance_score")
-        time.sleep(1)
-    except Exception as exc:
-        print(f"  endurance_score failed: {exc}", file=sys.stderr)
+    # Endurance score — daily. A multi-day range only returns weekly averages
+    # keyed by shifting dates, which lagged the real score by up to a week.
+    _sync_daily_series(conn, client, "endurance_score", "daily", _fetch_endurance_day,
+                       recent_days, precise_days, counts)
+    gone = _drop_legacy_rows(conn, "endurance_score", "daily", 20)
+    if gone:
+        print(f"  endurance_score: removed {gone} legacy weekly rows")
+        with conn, conn.cursor() as cur:  # derived from the old rows; recomputed after this pull
+            cur.execute("DELETE FROM performance_metrics WHERE metric='endurance_vo2_ratio'")
 
     # Hill score — daily points
     try:
@@ -537,6 +655,7 @@ def main() -> int:
         return 0
 
     hrv_days = int(os.environ.get("HRV_BACKFILL_DAYS", "0") or 0)
+    precise_days = int(os.environ.get("PRECISE_BACKFILL_DAYS", "0") or 0)
     skip_garmin = os.environ.get("SKIP_GARMIN_METRICS", "").strip() == "1"
 
     try:
@@ -561,7 +680,7 @@ def main() -> int:
             except Exception as exc:
                 print(f"  Garmin client unavailable ({exc}); metrics skipped.", file=sys.stderr)
 
-        counts = sync_garmin_metrics(conn, client, hrv_days=hrv_days)
+        counts = sync_garmin_metrics(conn, client, hrv_days=hrv_days, precise_days=precise_days)
         if counts:
             print("Performance metrics: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
 

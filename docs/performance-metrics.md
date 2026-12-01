@@ -48,11 +48,25 @@ last run of the day wins).
 **Note.** VO₂max is capacity, *not* efficiency. You can raise VO₂max while running economy stays
 flat — they are different qualities. That is exactly what your data shows.
 
+## VO₂max
+**What it is.** Garmin's running VO₂max estimate (ml/kg/min), the same number as Garmin Connect.
+**Direction.** Higher is better.
+**Source.** `get_max_metrics(day)` → `generic.vo2MaxPreciseValue` (e.g. 43.4), stored daily with the
+Garmin payload in `extra`. Garmin returns `[]` on days without an update, so the series only has
+points on update days. The per-activity `activities.vo2_max` is an integer that trails Garmin
+Connect by about one point (and walks carry it too), so it is used **only** as a bootstrap fallback
+while no precise value has ever been stored. The earlier note that `get_max_metrics` "returns
+empty" was wrong: it works per day.
+
 ## Endurance Score
 **What it is.** Garmin's composite of your ability to sustain prolonged effort, built from
 training history and VO₂max.
 **Direction.** Higher is better.
-**Source.** `get_endurance_score(start, end)` — weekly group averages.
+**Source.** `get_endurance_score(day, day)` → `enduranceScoreDTO.overallScore`, one request per
+day, stored as a **daily** value (`extra.daily = true`). Do not query a multi-day range: Garmin then
+returns weekly group averages keyed by dates that shift with the query window, which lagged the
+real score by up to a week and mixed two definitions in one series. Recent days are re-read on
+every sync (`HRV_BACKFILL_DAYS`, min 7); `PRECISE_BACKFILL_DAYS=N` fills N days of history.
 
 ## HRV (last night avg)
 **What it is.** Overnight heart-rate variability in milliseconds; the average of the beat-to-beat
@@ -354,3 +368,11 @@ failure there never breaks the activity pipeline.
 **Privacy.** Performance metrics are publicly readable, matching the rest of the dashboard. **Body
 weight is the exception** — it is only returned to an authenticated caller. Journal and todos are
 fully auth-gated.
+
+
+## Daily energy (`calories_active`)
+**What it is.** Garmin's day summary: `value` = active kcal; `extra` = total, BMR, and
+`resting_from_activity` (BMR burned while a recorded session ran, already counted inside that
+session's kcal).
+**Source.** `get_user_summary(day)` → `activeKilocalories`, `totalKilocalories`, `bmrKilocalories`,
+`restingCaloriesFromActivity`. Same daily refresh/backfill rules as VO₂max.
