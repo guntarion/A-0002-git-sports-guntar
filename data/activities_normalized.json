@@ -9653,5 +9653,22 @@
     "start_date_local": "2026-11-30T15:23:42",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "aerobic_te": 0.2,
+    "avg_hr": 83,
+    "calories": 87,
+    "date": "2026-12-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25251821586",
+    "max_hr": 120,
+    "moving_time": 1800.2110595703125,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-01T09:03:18",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
