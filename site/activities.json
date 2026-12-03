@@ -1,6 +1,320 @@
 {
   "activities": [
     {
+      "aerobic_te": 2.1,
+      "avg_cadence": 141,
+      "avg_hr": 109,
+      "avg_pace_secs_per_km": 550,
+      "avg_stride_len": 76.79,
+      "calories": 222,
+      "date": "2026-12-03",
+      "distance": 3272.2,
+      "elevation_gain": 63.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 1536,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 264,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25273157355",
+      "max_hr": 141,
+      "moving_time": 1798.9,
+      "name": "Walk and zone 2 recovery run",
+      "note": "Kaki masih sakit, terutama tepat setelah sakit.",
+      "raw_type": "walking",
+      "splits": [
+        {
+          "avg_hr": 91,
+          "avg_speed_mps": 1.574,
+          "distance": 1000.0,
+          "duration": 635.0,
+          "elevation_gain": 15.0,
+          "max_hr": 99,
+          "pace_secs_per_km": 635
+        },
+        {
+          "avg_hr": 111,
+          "avg_speed_mps": 1.82,
+          "distance": 1000.0,
+          "duration": 549.0,
+          "elevation_gain": 17.0,
+          "max_hr": 128,
+          "pace_secs_per_km": 549
+        },
+        {
+          "avg_hr": 127,
+          "avg_speed_mps": 2.075,
+          "distance": 1000.0,
+          "duration": 481.9,
+          "elevation_gain": 23.0,
+          "max_hr": 137,
+          "pace_secs_per_km": 482
+        },
+        {
+          "avg_hr": 132,
+          "avg_speed_mps": 2.038,
+          "distance": 272.2,
+          "duration": 133.0,
+          "elevation_gain": 8.0,
+          "max_hr": 141,
+          "pace_secs_per_km": 491
+        }
+      ],
+      "start_date_local": "2026-12-03T04:47:41",
+      "type": "Walk",
+      "vo2_max": 42.0
+    },
+    {
+      "aerobic_te": 0.1,
+      "avg_hr": 93,
+      "avg_pace_secs_per_km": 354,
+      "calories": 25,
+      "date": "2026-12-02",
+      "distance": 1055.8,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 374,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25267207552",
+      "max_hr": 104,
+      "moving_time": 365.0,
+      "name": "Sidoarjo Cycling",
+      "raw_type": "cycling",
+      "splits": [
+        {
+          "avg_hr": 93,
+          "avg_speed_mps": 2.823,
+          "distance": 1055.8,
+          "duration": 365.0,
+          "max_hr": 104,
+          "pace_secs_per_km": 354
+        }
+      ],
+      "start_date_local": "2026-12-02T18:51:25",
+      "type": "Ride"
+    },
+    {
+      "aerobic_te": 0.2,
+      "avg_hr": 104,
+      "avg_pace_secs_per_km": 299,
+      "calories": 27,
+      "date": "2026-12-02",
+      "distance": 1026.2,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 307,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25266327729",
+      "max_hr": 124,
+      "moving_time": 296.0,
+      "name": "Sidoarjo Cycling",
+      "raw_type": "cycling",
+      "splits": [
+        {
+          "avg_hr": 104,
+          "avg_speed_mps": 3.345,
+          "distance": 1026.2,
+          "duration": 296.0,
+          "max_hr": 124,
+          "pace_secs_per_km": 299
+        }
+      ],
+      "start_date_local": "2026-12-02T17:39:46",
+      "type": "Ride"
+    },
+    {
+      "aerobic_te": 0.1,
+      "avg_hr": 94,
+      "calories": 41,
+      "date": "2026-12-02",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 600,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25263573873",
+      "max_hr": 110,
+      "moving_time": 600.3,
+      "name": "Strength",
+      "raw_type": "strength_training",
+      "start_date_local": "2026-12-02T10:02:16",
+      "type": "WeightTraining"
+    },
+    {
+      "aerobic_te": 0.7,
+      "avg_cadence": 119,
+      "avg_ground_contact": 388,
+      "avg_hr": 105,
+      "avg_pace_secs_per_km": 560,
+      "avg_stride_len": 96.82,
+      "avg_vertical_osc": 8.0,
+      "calories": 154,
+      "date": "2026-12-02",
+      "distance": 3290.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 1843,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25263533703",
+      "max_hr": 127,
+      "moving_time": 1557.0,
+      "name": "Treadmill Running",
+      "raw_type": "treadmill_running",
+      "splits": [
+        {
+          "avg_hr": 93,
+          "avg_speed_mps": 1.429,
+          "distance": 1000.0,
+          "duration": 501.0,
+          "max_hr": 105,
+          "pace_secs_per_km": 700
+        },
+        {
+          "avg_hr": 107,
+          "avg_speed_mps": 2.236,
+          "distance": 1000.0,
+          "duration": 442.0,
+          "max_hr": 116,
+          "pace_secs_per_km": 447
+        },
+        {
+          "avg_hr": 115,
+          "avg_speed_mps": 2.067,
+          "distance": 1000.0,
+          "duration": 453.0,
+          "max_hr": 127,
+          "pace_secs_per_km": 484
+        },
+        {
+          "avg_hr": 114,
+          "avg_speed_mps": 1.367,
+          "distance": 290.7,
+          "duration": 161.0,
+          "max_hr": 125,
+          "pace_secs_per_km": 732
+        }
+      ],
+      "start_date_local": "2026-12-02T09:29:26",
+      "type": "VirtualRun"
+    },
+    {
       "aerobic_te": 0.2,
       "avg_hr": 83,
       "calories": 87,
@@ -276,7 +590,7 @@
       "max_hr": 145,
       "moving_time": 227.0,
       "name": "Sidoarjo Running",
-      "note": "keseleo sampai terjatuh waktu pemanasan",
+      "note": "keseleo sampai terjatuh waktu pemanasan\nCoaching di-pause karena ini",
       "raw_type": "running",
       "splits": [
         {
@@ -32854,7 +33168,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-01T18:26:13.402357+00:00",
+  "generated_at": "2026-12-02T23:40:57.959468+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

@@ -3422,6 +3422,41 @@
       "subtype": "strength_training",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 9,
+      "subtype": "treadmill_running",
+      "type": "VirtualRun",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 10,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 17,
+      "subtype": "cycling",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 18,
+      "subtype": "cycling",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 4,
+      "subtype": "walking",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4041,6 +4076,16 @@
           "distance": 1281.22998046875,
           "elevation_gain": 32.0,
           "moving_time": 346.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25266327729",
+            "25267207552"
+          ],
+          "count": 2,
+          "distance": 2082.0499267578125,
+          "elevation_gain": 0.0,
+          "moving_time": 661.0
         }
       },
       "Run": {
@@ -5236,6 +5281,15 @@
           "distance": 7360.0,
           "elevation_gain": 0.0,
           "moving_time": 3540.219985961914
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25263533703"
+          ],
+          "count": 1,
+          "distance": 3290.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1557.0
         }
       },
       "Walk": {
@@ -5902,6 +5956,15 @@
           "distance": 1065.97998046875,
           "elevation_gain": 9.0,
           "moving_time": 896.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "25273157355"
+          ],
+          "count": 1,
+          "distance": 3272.18994140625,
+          "elevation_gain": 63.0,
+          "moving_time": 1798.8519897460938
         }
       },
       "WeightTraining": {
@@ -6966,6 +7029,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1800.2110595703125
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25263573873"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 600.3289794921875
         }
       },
       "Workout": {
@@ -7451,7 +7523,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T18:25:56.521718+00:00",
+  "generated_at": "2026-12-02T23:40:39.221652+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",
