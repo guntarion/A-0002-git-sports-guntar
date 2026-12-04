@@ -1,6 +1,202 @@
 {
   "activities": [
     {
+      "aerobic_te": 0.2,
+      "avg_cadence": 99,
+      "avg_hr": 107,
+      "avg_pace_secs_per_km": 831,
+      "avg_stride_len": 72.87,
+      "calories": 45,
+      "date": "2026-12-04",
+      "distance": 703.3,
+      "elevation_gain": 11.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 584,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25283952522",
+      "max_hr": 116,
+      "moving_time": 583.0,
+      "name": "Sidoarjo Walking",
+      "raw_type": "walking",
+      "splits": [
+        {
+          "avg_hr": 107,
+          "avg_speed_mps": 1.204,
+          "distance": 703.3,
+          "duration": 583.0,
+          "elevation_gain": 11.0,
+          "max_hr": 116,
+          "pace_secs_per_km": 831
+        }
+      ],
+      "start_date_local": "2026-12-04T05:21:06",
+      "type": "Walk",
+      "vo2_max": 42.0
+    },
+    {
+      "aerobic_te": 3.1,
+      "avg_cadence": 155,
+      "avg_ground_contact": 276,
+      "avg_hr": 149,
+      "avg_pace_secs_per_km": 405,
+      "avg_stride_len": 96.03,
+      "avg_vertical_osc": 8.4,
+      "calories": 233,
+      "date": "2026-12-04",
+      "distance": 3021.1,
+      "elevation_gain": 50.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 57,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 203,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 703,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 261,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25283844883",
+      "max_hr": 168,
+      "moving_time": 1222.8,
+      "name": "Sidoarjo Running",
+      "raw_type": "running",
+      "splits": [
+        {
+          "avg_hr": 144,
+          "avg_speed_mps": 2.606,
+          "distance": 1000.0,
+          "duration": 383.8,
+          "elevation_gain": 5.0,
+          "max_hr": 156,
+          "pace_secs_per_km": 384
+        },
+        {
+          "avg_hr": 149,
+          "avg_speed_mps": 2.415,
+          "distance": 1000.0,
+          "duration": 414.0,
+          "elevation_gain": 26.0,
+          "max_hr": 161,
+          "pace_secs_per_km": 414
+        },
+        {
+          "avg_hr": 154,
+          "avg_speed_mps": 2.381,
+          "distance": 1000.0,
+          "duration": 420.0,
+          "elevation_gain": 18.0,
+          "max_hr": 168,
+          "pace_secs_per_km": 420
+        },
+        {
+          "avg_hr": 168,
+          "avg_speed_mps": 3.395,
+          "distance": 21.1,
+          "duration": 5.0,
+          "elevation_gain": 2.0,
+          "max_hr": 168,
+          "pace_secs_per_km": 295
+        }
+      ],
+      "start_date_local": "2026-12-04T04:54:20",
+      "type": "Run",
+      "vo2_max": 43.0
+    },
+    {
+      "aerobic_te": 0.1,
+      "avg_hr": 85,
+      "avg_pace_secs_per_km": 295,
+      "calories": 27,
+      "date": "2026-12-03",
+      "distance": 1672.2,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 476,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25278179967",
+      "max_hr": 96,
+      "moving_time": 490.0,
+      "name": "Sidoarjo Cycling",
+      "raw_type": "cycling",
+      "splits": [
+        {
+          "avg_hr": 85,
+          "avg_speed_mps": 3.388,
+          "distance": 1672.2,
+          "duration": 490.0,
+          "max_hr": 96,
+          "pace_secs_per_km": 295
+        }
+      ],
+      "start_date_local": "2026-12-03T18:57:47",
+      "type": "Ride"
+    },
+    {
       "aerobic_te": 2.1,
       "avg_cadence": 141,
       "avg_hr": 109,
@@ -33168,7 +33364,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-02T23:40:57.959468+00:00",
+  "generated_at": "2026-12-04T02:45:42.286084+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",
