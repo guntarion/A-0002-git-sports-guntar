@@ -3499,6 +3499,27 @@
       "subtype": "strength_training",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 15,
+      "subtype": "treadmill_running",
+      "type": "VirtualRun",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 15,
+      "subtype": "jump_rope",
+      "type": "jump_rope",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 15,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5359,6 +5380,15 @@
           "distance": 3290.0,
           "elevation_gain": 0.0,
           "moving_time": 1557.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "25307547032"
+          ],
+          "count": 1,
+          "distance": 7250.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3529.561004638672
         }
       },
       "Walk": {
@@ -7125,6 +7155,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 600.2839965820312
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "25317581479"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 900.3389892578125
         }
       },
       "Workout": {
@@ -7553,6 +7592,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 84.19999694824219
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "25317452577"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 94.91999816894531
         }
       },
       "meditation": {
@@ -7619,7 +7667,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T09:44:52.706912+00:00",
+  "generated_at": "2026-12-07T10:51:12.321768+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",

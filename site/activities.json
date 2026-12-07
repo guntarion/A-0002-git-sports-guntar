@@ -2,6 +2,203 @@
   "activities": [
     {
       "aerobic_te": 0.2,
+      "avg_hr": 95,
+      "calories": 65,
+      "date": "2026-12-07",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 900,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25317581479",
+      "max_hr": 117,
+      "moving_time": 900.3,
+      "name": "Strength",
+      "raw_type": "strength_training",
+      "start_date_local": "2026-12-07T15:46:38",
+      "type": "WeightTraining"
+    },
+    {
+      "aerobic_te": 0.1,
+      "avg_hr": 103,
+      "calories": 16,
+      "date": "2026-12-07",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 165,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25317452577",
+      "max_hr": 112,
+      "moving_time": 94.9,
+      "name": "Jump Rope",
+      "raw_type": "jump_rope",
+      "start_date_local": "2026-12-07T15:39:09",
+      "type": "jump_rope"
+    },
+    {
+      "aerobic_te": 2.6,
+      "avg_cadence": 133,
+      "avg_ground_contact": 390,
+      "avg_hr": 127,
+      "avg_pace_secs_per_km": 497,
+      "avg_stride_len": 95.62,
+      "avg_vertical_osc": 8.0,
+      "calories": 483,
+      "date": "2026-12-06",
+      "distance": 7250.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 1655,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 1504,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 422,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25307547032",
+      "max_hr": 149,
+      "moving_time": 3529.6,
+      "name": "Treadmill Running",
+      "raw_type": "treadmill_running",
+      "splits": [
+        {
+          "avg_hr": 102,
+          "avg_speed_mps": 1.778,
+          "distance": 1000.0,
+          "duration": 523.0,
+          "max_hr": 116,
+          "pace_secs_per_km": 562
+        },
+        {
+          "avg_hr": 111,
+          "avg_speed_mps": 1.813,
+          "distance": 1000.0,
+          "duration": 531.0,
+          "max_hr": 126,
+          "pace_secs_per_km": 552
+        },
+        {
+          "avg_hr": 127,
+          "avg_speed_mps": 2.209,
+          "distance": 1000.0,
+          "duration": 452.7,
+          "max_hr": 135,
+          "pace_secs_per_km": 453
+        },
+        {
+          "avg_hr": 134,
+          "avg_speed_mps": 2.227,
+          "distance": 1000.0,
+          "duration": 449.0,
+          "max_hr": 141,
+          "pace_secs_per_km": 449
+        },
+        {
+          "avg_hr": 139,
+          "avg_speed_mps": 2.258,
+          "distance": 1000.0,
+          "duration": 442.8,
+          "max_hr": 145,
+          "pace_secs_per_km": 443
+        },
+        {
+          "avg_hr": 136,
+          "avg_speed_mps": 2.183,
+          "distance": 1000.0,
+          "duration": 449.0,
+          "max_hr": 143,
+          "pace_secs_per_km": 458
+        },
+        {
+          "avg_hr": 142,
+          "avg_speed_mps": 2.315,
+          "distance": 1000.0,
+          "duration": 432.0,
+          "max_hr": 147,
+          "pace_secs_per_km": 432
+        },
+        {
+          "avg_hr": 147,
+          "avg_speed_mps": 2.422,
+          "distance": 609.2,
+          "duration": 250.0,
+          "max_hr": 149,
+          "pace_secs_per_km": 413
+        }
+      ],
+      "start_date_local": "2026-12-06T15:43:02",
+      "type": "VirtualRun"
+    },
+    {
+      "aerobic_te": 0.2,
       "avg_hr": 97,
       "calories": 47,
       "date": "2026-12-05",
@@ -33502,7 +33699,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-06T09:44:52.756373+00:00",
+  "generated_at": "2026-12-07T10:51:32.108054+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",
