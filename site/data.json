@@ -3520,6 +3520,20 @@
       "subtype": "strength_training",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 4,
+      "subtype": "walking",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 4,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5218,6 +5232,15 @@
           "distance": 3021.090087890625,
           "elevation_gain": 50.0,
           "moving_time": 1222.7999877929688
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "25325094206"
+          ],
+          "count": 1,
+          "distance": 3005.110107421875,
+          "elevation_gain": 70.0,
+          "moving_time": 1225.1569900512695
         }
       },
       "TrailRun": {
@@ -6073,6 +6096,15 @@
           "distance": 703.2999877929688,
           "elevation_gain": 11.0,
           "moving_time": 583.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "25324919131"
+          ],
+          "count": 1,
+          "distance": 548.02001953125,
+          "elevation_gain": 15.0,
+          "moving_time": 368.0
         }
       },
       "WeightTraining": {
@@ -7667,7 +7699,7 @@
       }
     }
   },
-  "generated_at": "2026-12-07T10:51:12.321768+00:00",
+  "generated_at": "2026-12-08T12:41:15.980584+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",
