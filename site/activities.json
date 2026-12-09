@@ -1,6 +1,83 @@
 {
   "activities": [
     {
+      "aerobic_te": 3.0,
+      "avg_cadence": 164,
+      "avg_ground_contact": 275,
+      "avg_hr": 159,
+      "avg_pace_secs_per_km": 378,
+      "avg_stride_len": 96.25,
+      "avg_vertical_osc": 8.8,
+      "calories": 172,
+      "date": "2026-12-09",
+      "distance": 2230.3,
+      "elevation_gain": 34.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 24,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 44,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 119,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 643,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 12,
+          "zone": 5
+        }
+      ],
+      "id": "25340049102",
+      "max_hr": 170,
+      "moving_time": 840.6,
+      "name": "Sidoarjo Running",
+      "raw_type": "running",
+      "splits": [
+        {
+          "avg_hr": 151,
+          "avg_speed_mps": 2.663,
+          "distance": 1000.0,
+          "duration": 375.0,
+          "elevation_gain": 13.0,
+          "max_hr": 163,
+          "pace_secs_per_km": 376
+        },
+        {
+          "avg_hr": 165,
+          "avg_speed_mps": 2.634,
+          "distance": 1000.0,
+          "duration": 379.6,
+          "elevation_gain": 19.0,
+          "max_hr": 170,
+          "pace_secs_per_km": 380
+        },
+        {
+          "avg_hr": 167,
+          "avg_speed_mps": 2.638,
+          "distance": 230.3,
+          "duration": 86.0,
+          "elevation_gain": 3.0,
+          "max_hr": 170,
+          "pace_secs_per_km": 379
+        }
+      ],
+      "start_date_local": "2026-12-09T16:17:19",
+      "type": "Run",
+      "vo2_max": 43.0
+    },
+    {
       "aerobic_te": 2.9,
       "anaerobic_te": 0.2,
       "avg_cadence": 146,
@@ -33930,7 +34007,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-08T12:41:32.489324+00:00",
+  "generated_at": "2026-12-09T14:02:30.689214+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

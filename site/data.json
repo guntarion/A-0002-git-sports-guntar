@@ -3534,6 +3534,13 @@
       "subtype": "running",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 16,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5241,6 +5248,15 @@
           "distance": 3005.110107421875,
           "elevation_gain": 70.0,
           "moving_time": 1225.1569900512695
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "25340049102"
+          ],
+          "count": 1,
+          "distance": 2230.280029296875,
+          "elevation_gain": 34.0,
+          "moving_time": 840.6340026855469
         }
       },
       "TrailRun": {
@@ -7699,7 +7715,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T12:41:15.980584+00:00",
+  "generated_at": "2026-12-09T14:02:11.927030+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",

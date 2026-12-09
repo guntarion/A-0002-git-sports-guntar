@@ -9982,5 +9982,28 @@
     "type": "Run",
     "vo2_max": 43.0,
     "year": 2026
+  },
+  {
+    "aerobic_te": 3.0,
+    "avg_cadence": 164,
+    "avg_ground_contact": 275,
+    "avg_hr": 159,
+    "avg_speed_mps": 2.647,
+    "avg_stride_len": 96.25,
+    "avg_vertical_osc": 8.8,
+    "calories": 172,
+    "date": "2026-12-09",
+    "distance": 2230.280029296875,
+    "elevation_gain": 34.0,
+    "id": "25340049102",
+    "max_hr": 170,
+    "moving_time": 840.6340026855469,
+    "name": "Sidoarjo Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-09T16:17:19",
+    "type": "Run",
+    "vo2_max": 43.0,
+    "year": 2026
   }
 ]
