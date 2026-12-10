@@ -3541,6 +3541,27 @@
       "subtype": "running",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 16,
+      "subtype": "jump_rope",
+      "type": "jump_rope",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 16,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 19,
+      "subtype": "cycling",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4188,6 +4209,15 @@
           "distance": 715.4500122070312,
           "elevation_gain": 11.0,
           "moving_time": 154.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "25351956987"
+          ],
+          "count": 1,
+          "distance": 1661.3499755859375,
+          "elevation_gain": 0.0,
+          "moving_time": 447.0
         }
       },
       "Run": {
@@ -7212,6 +7242,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 900.3389892578125
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "25350585435"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 600.3140258789062
         }
       },
       "Workout": {
@@ -7649,6 +7688,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 94.91999816894531
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "25350509665"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 199.75999450683594
         }
       },
       "meditation": {
@@ -7715,7 +7763,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09T14:02:11.927030+00:00",
+  "generated_at": "2026-12-10T16:14:00.974632+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",
