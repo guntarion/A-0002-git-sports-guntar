@@ -3562,6 +3562,20 @@
       "subtype": "cycling",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 4,
+      "subtype": "cycling",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 17,
+      "subtype": "cycling",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4218,6 +4232,16 @@
           "distance": 1661.3499755859375,
           "elevation_gain": 0.0,
           "moving_time": 447.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "25356898369",
+            "25361290001"
+          ],
+          "count": 2,
+          "distance": 3535.7899169921875,
+          "elevation_gain": 112.0,
+          "moving_time": 934.0
         }
       },
       "Run": {
@@ -7763,7 +7787,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T16:14:00.974632+00:00",
+  "generated_at": "2026-12-11T17:27:51.490641+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",

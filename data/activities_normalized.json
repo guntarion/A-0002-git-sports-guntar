@@ -10057,5 +10057,40 @@
     "start_date_local": "2026-12-10T19:01:44",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "avg_hr": 81,
+    "avg_speed_mps": 2.968,
+    "calories": 17,
+    "date": "2026-12-11",
+    "distance": 1022.1199951171875,
+    "elevation_gain": 36.0,
+    "id": "25356898369",
+    "max_hr": 89,
+    "moving_time": 343.0,
+    "name": "Sidoarjo Cycling",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-12-11T04:15:49",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "aerobic_te": 0.8,
+    "avg_hr": 112,
+    "avg_speed_mps": 4.248,
+    "calories": 64,
+    "date": "2026-12-11",
+    "distance": 2513.669921875,
+    "elevation_gain": 76.0,
+    "id": "25361290001",
+    "max_hr": 138,
+    "moving_time": 591.0,
+    "name": "Sidoarjo Cycling",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-12-11T17:45:53",
+    "type": "Ride",
+    "year": 2026
   }
 ]
