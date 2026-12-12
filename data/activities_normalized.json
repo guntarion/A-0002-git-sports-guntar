@@ -10092,5 +10092,39 @@
     "start_date_local": "2026-12-11T17:45:53",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "aerobic_te": 0.3,
+    "avg_hr": 112,
+    "calories": 32,
+    "date": "2026-12-12",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25368228431",
+    "max_hr": 127,
+    "moving_time": 198.1999969482422,
+    "name": "Jump Rope",
+    "raw_activity_type": "jump_rope",
+    "raw_type": "jump_rope",
+    "start_date_local": "2026-12-12T10:00:32",
+    "type": "jump_rope",
+    "year": 2026
+  },
+  {
+    "aerobic_te": 0.3,
+    "avg_hr": 109,
+    "calories": 32,
+    "date": "2026-12-12",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25368245877",
+    "max_hr": 125,
+    "moving_time": 300.4570007324219,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-12T10:05:59",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
