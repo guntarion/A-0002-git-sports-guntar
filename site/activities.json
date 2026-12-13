@@ -1,6 +1,107 @@
 {
   "activities": [
     {
+      "aerobic_te": 3.9,
+      "avg_cadence": 162,
+      "avg_ground_contact": 277,
+      "avg_hr": 161,
+      "avg_pace_secs_per_km": 403,
+      "avg_stride_len": 92.44,
+      "avg_vertical_osc": 8.4,
+      "calories": 406,
+      "date": "2026-12-13",
+      "distance": 5017.1,
+      "elevation_gain": 55.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 36,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 60,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 328,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 1197,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 400,
+          "zone": 5
+        }
+      ],
+      "id": "25377354527",
+      "max_hr": 180,
+      "moving_time": 2017.6,
+      "name": "Surabaya Sedulur Run",
+      "raw_type": "running",
+      "splits": [
+        {
+          "avg_hr": 145,
+          "avg_speed_mps": 2.407,
+          "distance": 1000.0,
+          "duration": 415.4,
+          "max_hr": 157,
+          "pace_secs_per_km": 415
+        },
+        {
+          "avg_hr": 159,
+          "avg_speed_mps": 2.534,
+          "distance": 1000.0,
+          "duration": 394.0,
+          "elevation_gain": 4.0,
+          "max_hr": 164,
+          "pace_secs_per_km": 395
+        },
+        {
+          "avg_hr": 163,
+          "avg_speed_mps": 2.501,
+          "distance": 1000.0,
+          "duration": 399.0,
+          "max_hr": 168,
+          "pace_secs_per_km": 400
+        },
+        {
+          "avg_hr": 168,
+          "avg_speed_mps": 2.498,
+          "distance": 1000.0,
+          "duration": 400.0,
+          "elevation_gain": 8.0,
+          "max_hr": 173,
+          "pace_secs_per_km": 400
+        },
+        {
+          "avg_hr": 169,
+          "avg_speed_mps": 2.468,
+          "distance": 1000.0,
+          "duration": 405.2,
+          "elevation_gain": 44.0,
+          "max_hr": 179,
+          "pace_secs_per_km": 405
+        },
+        {
+          "avg_hr": 179,
+          "avg_speed_mps": 3.016,
+          "distance": 17.1,
+          "duration": 4.0,
+          "max_hr": 180,
+          "pace_secs_per_km": 332
+        }
+      ],
+      "start_date_local": "2026-12-13T05:16:37",
+      "type": "Run",
+      "vo2_max": 43.0
+    },
+    {
       "aerobic_te": 0.3,
       "avg_hr": 109,
       "calories": 32,
@@ -34335,7 +34436,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-12T16:20:42.715061+00:00",
+  "generated_at": "2026-12-13T15:20:53.075799+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

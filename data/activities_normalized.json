@@ -10126,5 +10126,28 @@
     "start_date_local": "2026-12-12T10:05:59",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "aerobic_te": 3.9,
+    "avg_cadence": 162,
+    "avg_ground_contact": 277,
+    "avg_hr": 161,
+    "avg_speed_mps": 2.482,
+    "avg_stride_len": 92.44,
+    "avg_vertical_osc": 8.4,
+    "calories": 406,
+    "date": "2026-12-13",
+    "distance": 5017.10986328125,
+    "elevation_gain": 55.0,
+    "id": "25377354527",
+    "max_hr": 180,
+    "moving_time": 2017.5880126953125,
+    "name": "Surabaya Sedulur Run",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-13T05:16:37",
+    "type": "Run",
+    "vo2_max": 43.0,
+    "year": 2026
   }
 ]
