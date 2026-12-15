@@ -1,6 +1,90 @@
 {
   "activities": [
     {
+      "aerobic_te": 2.4,
+      "avg_cadence": 151,
+      "avg_ground_contact": 303,
+      "avg_hr": 136,
+      "avg_pace_secs_per_km": 476,
+      "avg_stride_len": 82.42,
+      "avg_vertical_osc": 8.3,
+      "calories": 238,
+      "date": "2026-12-15",
+      "distance": 3137.1,
+      "elevation_gain": 118.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 213,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 1224,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 57,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25397266470",
+      "max_hr": 145,
+      "moving_time": 1491.6,
+      "name": "Sidoarjo Running",
+      "raw_type": "running",
+      "splits": [
+        {
+          "avg_hr": 130,
+          "avg_speed_mps": 2.125,
+          "distance": 1000.0,
+          "duration": 470.0,
+          "max_hr": 138,
+          "pace_secs_per_km": 471
+        },
+        {
+          "avg_hr": 138,
+          "avg_speed_mps": 2.132,
+          "distance": 1000.0,
+          "duration": 469.0,
+          "elevation_gain": 62.0,
+          "max_hr": 143,
+          "pace_secs_per_km": 469
+        },
+        {
+          "avg_hr": 138,
+          "avg_speed_mps": 2.022,
+          "distance": 1000.0,
+          "duration": 494.6,
+          "elevation_gain": 56.0,
+          "max_hr": 145,
+          "pace_secs_per_km": 495
+        },
+        {
+          "avg_hr": 141,
+          "avg_speed_mps": 2.304,
+          "distance": 137.2,
+          "duration": 58.0,
+          "max_hr": 145,
+          "pace_secs_per_km": 434
+        }
+      ],
+      "start_date_local": "2026-12-15T04:52:40",
+      "type": "Run",
+      "vo2_max": 43.0
+    },
+    {
       "aerobic_te": 0.3,
       "avg_hr": 96,
       "calories": 68,
@@ -34520,7 +34604,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-14T16:42:32.942415+00:00",
+  "generated_at": "2026-12-15T21:03:43.828133+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",
