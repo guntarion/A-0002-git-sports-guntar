@@ -1,6 +1,92 @@
 {
   "activities": [
     {
+      "aerobic_te": 0.4,
+      "anaerobic_te": 0.1,
+      "avg_hr": 96,
+      "calories": 89,
+      "date": "2026-12-16",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 1174,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 26,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25409782652",
+      "max_hr": 140,
+      "moving_time": 1200.4,
+      "name": "Strength",
+      "raw_type": "strength_training",
+      "start_date_local": "2026-12-16T09:18:17",
+      "type": "WeightTraining"
+    },
+    {
+      "aerobic_te": 1.5,
+      "anaerobic_te": 0.8,
+      "avg_hr": 138,
+      "calories": 57,
+      "date": "2026-12-16",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 97,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 120,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 63,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 55,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25409698084",
+      "max_hr": 168,
+      "moving_time": 203.2,
+      "name": "Jump Rope",
+      "raw_type": "jump_rope",
+      "start_date_local": "2026-12-16T09:09:29",
+      "type": "jump_rope"
+    },
+    {
       "aerobic_te": 2.4,
       "avg_cadence": 151,
       "avg_ground_contact": 303,
@@ -34604,7 +34690,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-15T21:03:43.828133+00:00",
+  "generated_at": "2026-12-16T13:03:27.398834+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",
