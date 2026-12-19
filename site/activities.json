@@ -1,6 +1,49 @@
 {
   "activities": [
     {
+      "aerobic_te": 0.2,
+      "anaerobic_te": 0.1,
+      "avg_hr": 99,
+      "calories": 31,
+      "date": "2026-12-19",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 343,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 6,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 12,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25439419175",
+      "max_hr": 146,
+      "moving_time": 360.7,
+      "name": "Strength",
+      "raw_type": "strength_training",
+      "start_date_local": "2026-12-19T10:23:30",
+      "type": "WeightTraining"
+    },
+    {
       "aerobic_te": 2.3,
       "avg_cadence": 137,
       "avg_ground_contact": 376,
@@ -35124,7 +35167,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-18T07:37:24.527272+00:00",
+  "generated_at": "2026-12-19T07:18:37.120391+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

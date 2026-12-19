@@ -3660,6 +3660,13 @@
       "subtype": "treadmill_running",
       "type": "VirtualRun",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 10,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -7440,6 +7447,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1200.383056640625
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25439419175"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 360.6940002441406
         }
       },
       "Workout": {
@@ -7979,7 +7995,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T07:37:07.537748+00:00",
+  "generated_at": "2026-12-19T07:18:21.324165+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",

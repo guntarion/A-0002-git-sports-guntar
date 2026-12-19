@@ -10326,5 +10326,23 @@
     "start_date_local": "2026-12-18T08:48:05",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "aerobic_te": 0.2,
+    "anaerobic_te": 0.1,
+    "avg_hr": 99,
+    "calories": 31,
+    "date": "2026-12-19",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25439419175",
+    "max_hr": 146,
+    "moving_time": 360.6940002441406,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-19T10:23:30",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
