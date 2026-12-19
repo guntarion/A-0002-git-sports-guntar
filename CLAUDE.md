@@ -92,6 +92,7 @@ Every DB/AI stage is **non-fatal** — a failure there must never break the acti
 | `/api/locations` | **required** | Session coordinates + GPS routes — never public |
 | `/api/body` | **required** | Newest `body_summary` row (weight, BMI, blood pressure, insights) — never public |
 | `/api/activity-detail?id=` | public | Per-sample streams (HR/pace/cadence/power/stamina… over time & distance) + full Garmin summary + power zones for ONE activity. No GPS |
+| `/api/mcp` | — (public, read-only) | MCP server for claude.ai (JSON-RPC over POST). Tools: activities/detail/streams, performance metrics + summary, running economy, best efforts, latest AI report. Never body, GPS, journal or todos (they need auth; this has none). **Must be committed** — the daily deploy builds from git, so an untracked `api/mcp.js` silently 404s |
 
 \* Public read matches the rest of the dashboard. **`weight_kg` is the one exception** — returned
 only to an authenticated caller.
