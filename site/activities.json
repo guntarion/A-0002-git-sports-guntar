@@ -1,6 +1,143 @@
 {
   "activities": [
     {
+      "aerobic_te": 3.0,
+      "anaerobic_te": 0.9,
+      "avg_cadence": 27,
+      "avg_hr": 124,
+      "avg_pace_secs_per_km": 2169,
+      "avg_stride_len": 120.81,
+      "calories": 644,
+      "date": "2026-12-20",
+      "distance": 2524.2,
+      "elevation_gain": 475.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 3212,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 897,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 1114,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 254,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25449169067",
+      "max_hr": 165,
+      "moving_time": 1686.0,
+      "name": "Mojokerto Hiking",
+      "raw_type": "hiking",
+      "splits": [
+        {
+          "avg_hr": 117,
+          "avg_speed_mps": 0.571,
+          "distance": 1000.0,
+          "duration": 744.0,
+          "elevation_gain": 177.0,
+          "max_hr": 148,
+          "pace_secs_per_km": 1751
+        },
+        {
+          "avg_hr": 106,
+          "avg_speed_mps": 0.371,
+          "distance": 487.8,
+          "duration": 197.0,
+          "elevation_gain": 69.0,
+          "max_hr": 144,
+          "pace_secs_per_km": 2695
+        },
+        {
+          "avg_hr": 139,
+          "avg_speed_mps": 0.44,
+          "distance": 1000.0,
+          "duration": 733.0,
+          "elevation_gain": 229.0,
+          "max_hr": 165,
+          "pace_secs_per_km": 2273
+        },
+        {
+          "avg_hr": 139,
+          "avg_speed_mps": 0.267,
+          "distance": 36.4,
+          "duration": 12.0,
+          "max_hr": 154,
+          "pace_secs_per_km": 3745
+        }
+      ],
+      "start_date_local": "2026-12-20T08:01:24",
+      "type": "Hike"
+    },
+    {
+      "aerobic_te": 0.3,
+      "avg_hr": 108,
+      "avg_pace_secs_per_km": 260,
+      "calories": 61,
+      "date": "2026-12-19",
+      "distance": 2303.1,
+      "elevation_gain": 10.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 599,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25443076615",
+      "max_hr": 116,
+      "moving_time": 596.0,
+      "name": "Sidoarjo Cycling",
+      "raw_type": "cycling",
+      "splits": [
+        {
+          "avg_hr": 108,
+          "avg_speed_mps": 3.843,
+          "distance": 2303.1,
+          "duration": 596.0,
+          "elevation_gain": 10.0,
+          "max_hr": 116,
+          "pace_secs_per_km": 260
+        }
+      ],
+      "start_date_local": "2026-12-19T19:05:12",
+      "type": "Ride"
+    },
+    {
       "aerobic_te": 0.2,
       "anaerobic_te": 0.1,
       "avg_hr": 99,
@@ -35167,7 +35304,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-19T07:18:37.120391+00:00",
+  "generated_at": "2026-12-20T07:28:43.952786+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",
