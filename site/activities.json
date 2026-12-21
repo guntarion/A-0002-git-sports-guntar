@@ -1,6 +1,191 @@
 {
   "activities": [
     {
+      "aerobic_te": 0.4,
+      "avg_cadence": 136,
+      "avg_hr": 123,
+      "avg_pace_secs_per_km": 615,
+      "avg_stride_len": 71.28,
+      "calories": 19,
+      "date": "2026-12-20",
+      "distance": 204.7,
+      "elevation_gain": 13.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 83,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 43,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25449837518",
+      "max_hr": 135,
+      "moving_time": 118.0,
+      "name": "Mojokerto Walking",
+      "raw_type": "walking",
+      "splits": [
+        {
+          "avg_hr": 123,
+          "avg_speed_mps": 1.625,
+          "distance": 204.7,
+          "duration": 118.0,
+          "elevation_gain": 13.0,
+          "max_hr": 135,
+          "pace_secs_per_km": 615
+        }
+      ],
+      "start_date_local": "2026-12-20T14:56:00",
+      "type": "Walk"
+    },
+    {
+      "aerobic_te": 0.6,
+      "avg_cadence": 71,
+      "avg_hr": 115,
+      "avg_pace_secs_per_km": 1250,
+      "avg_stride_len": 67.37,
+      "calories": 64,
+      "date": "2026-12-20",
+      "distance": 422.0,
+      "elevation_gain": 33.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 527,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25449837174",
+      "max_hr": 127,
+      "moving_time": 454.0,
+      "name": "Mojokerto Hiking",
+      "raw_type": "hiking",
+      "splits": [
+        {
+          "avg_hr": 115,
+          "avg_speed_mps": 0.8,
+          "distance": 422.0,
+          "duration": 454.0,
+          "elevation_gain": 33.0,
+          "max_hr": 127,
+          "pace_secs_per_km": 1250
+        }
+      ],
+      "start_date_local": "2026-12-20T11:34:07",
+      "type": "Hike"
+    },
+    {
+      "aerobic_te": 2.2,
+      "avg_cadence": 89,
+      "avg_ground_contact": 366,
+      "avg_hr": 136,
+      "avg_pace_secs_per_km": 1068,
+      "avg_stride_len": 84.73,
+      "avg_vertical_osc": 5.9,
+      "calories": 155,
+      "date": "2026-12-20",
+      "distance": 870.5,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 254,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 505,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 168,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25449836961",
+      "max_hr": 153,
+      "moving_time": 634.0,
+      "name": "Treadmill Running",
+      "raw_type": "treadmill_running",
+      "splits": [
+        {
+          "avg_hr": 139,
+          "avg_speed_mps": 0.804,
+          "distance": 2.9,
+          "duration": 1.0,
+          "max_hr": 139,
+          "pace_secs_per_km": 1244
+        },
+        {
+          "avg_hr": 137,
+          "avg_speed_mps": 0.99,
+          "distance": 864.8,
+          "duration": 628.0,
+          "max_hr": 153,
+          "pace_secs_per_km": 1010
+        },
+        {
+          "avg_hr": 129,
+          "avg_speed_mps": 0.061,
+          "distance": 2.8,
+          "duration": 5.0,
+          "max_hr": 135,
+          "pace_secs_per_km": 16393
+        }
+      ],
+      "start_date_local": "2026-12-20T10:46:34",
+      "type": "VirtualRun"
+    },
+    {
       "aerobic_te": 3.0,
       "anaerobic_te": 0.9,
       "avg_cadence": 27,
@@ -35304,7 +35489,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-20T07:28:43.952786+00:00",
+  "generated_at": "2026-12-21T08:16:09.362860+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

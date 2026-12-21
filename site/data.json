@@ -3681,6 +3681,27 @@
       "subtype": "hiking",
       "type": "Hike",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 10,
+      "subtype": "treadmill_running",
+      "type": "VirtualRun",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 11,
+      "subtype": "hiking",
+      "type": "Hike",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 14,
+      "subtype": "walking",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -3724,12 +3745,13 @@
         },
         "2026-12-20": {
           "activity_ids": [
-            "25449169067"
+            "25449169067",
+            "25449837174"
           ],
-          "count": 1,
-          "distance": 2524.2099609375,
-          "elevation_gain": 475.0,
-          "moving_time": 1686.0
+          "count": 2,
+          "distance": 2946.219970703125,
+          "elevation_gain": 508.0,
+          "moving_time": 2140.0
         }
       },
       "Ride": {
@@ -5650,6 +5672,15 @@
           "distance": 7160.0,
           "elevation_gain": 0.0,
           "moving_time": 3573.061004638672
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "25449836961"
+          ],
+          "count": 1,
+          "distance": 870.47998046875,
+          "elevation_gain": 0.0,
+          "moving_time": 634.0
         }
       },
       "Walk": {
@@ -6352,6 +6383,15 @@
           "distance": 830.3099975585938,
           "elevation_gain": 19.0,
           "moving_time": 516.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "25449837518"
+          ],
+          "count": 1,
+          "distance": 204.7100067138672,
+          "elevation_gain": 13.0,
+          "moving_time": 118.0
         }
       },
       "WeightTraining": {
@@ -8027,7 +8067,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T07:28:26.033241+00:00",
+  "generated_at": "2026-12-21T08:15:49.427859+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",
