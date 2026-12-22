@@ -1,0 +1,39 @@
+{
+  "hr_zones": [
+    {
+      "low_bpm": 57,
+      "seconds": 287,
+      "zone": 1
+    },
+    {
+      "low_bpm": 131,
+      "seconds": 1,
+      "zone": 2
+    },
+    {
+      "low_bpm": 144,
+      "seconds": 0,
+      "zone": 3
+    },
+    {
+      "low_bpm": 156,
+      "seconds": 0,
+      "zone": 4
+    },
+    {
+      "low_bpm": 169,
+      "seconds": 0,
+      "zone": 5
+    }
+  ],
+  "id": "25467451597",
+  "splits": [
+    {
+      "avg_hr": 117,
+      "avg_speed_mps": 1.512,
+      "distance": 435.4,
+      "duration": 286.0,
+      "max_hr": 131
+    }
+  ]
+}

@@ -1,6 +1,323 @@
 {
   "activities": [
     {
+      "aerobic_te": 3.3,
+      "avg_cadence": 144,
+      "avg_ground_contact": 282,
+      "avg_hr": 148,
+      "avg_pace_secs_per_km": 421,
+      "avg_stride_len": 92.47,
+      "avg_vertical_osc": 8.2,
+      "calories": 349,
+      "date": "2026-12-22",
+      "distance": 4510.0,
+      "elevation_gain": 202.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 147,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 441,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 646,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 654,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25467684081",
+      "max_hr": 167,
+      "moving_time": 1884.7,
+      "name": "Surabaya Running",
+      "raw_type": "running",
+      "splits": [
+        {
+          "avg_hr": 129,
+          "avg_speed_mps": 2.271,
+          "distance": 681.2,
+          "duration": 297.0,
+          "elevation_gain": 10.0,
+          "max_hr": 148,
+          "pace_secs_per_km": 440
+        },
+        {
+          "avg_hr": 146,
+          "avg_speed_mps": 2.692,
+          "distance": 53.8,
+          "duration": 20.0,
+          "max_hr": 147,
+          "pace_secs_per_km": 371
+        },
+        {
+          "avg_hr": 141,
+          "avg_speed_mps": 2.087,
+          "distance": 62.6,
+          "duration": 30.0,
+          "max_hr": 143,
+          "pace_secs_per_km": 479
+        },
+        {
+          "avg_hr": 140,
+          "avg_speed_mps": 2.73,
+          "distance": 54.6,
+          "duration": 20.0,
+          "max_hr": 142,
+          "pace_secs_per_km": 366
+        },
+        {
+          "avg_hr": 140,
+          "avg_speed_mps": 1.96,
+          "distance": 58.8,
+          "duration": 30.0,
+          "max_hr": 144,
+          "pace_secs_per_km": 510
+        },
+        {
+          "avg_hr": 141,
+          "avg_speed_mps": 2.746,
+          "distance": 54.9,
+          "duration": 20.0,
+          "max_hr": 144,
+          "pace_secs_per_km": 364
+        },
+        {
+          "avg_hr": 139,
+          "avg_speed_mps": 1.569,
+          "distance": 47.1,
+          "duration": 30.0,
+          "max_hr": 146,
+          "pace_secs_per_km": 637
+        },
+        {
+          "avg_hr": 137,
+          "avg_speed_mps": 2.952,
+          "distance": 59.0,
+          "duration": 20.0,
+          "max_hr": 142,
+          "pace_secs_per_km": 339
+        },
+        {
+          "avg_hr": 140,
+          "avg_speed_mps": 1.587,
+          "distance": 47.6,
+          "duration": 30.0,
+          "max_hr": 144,
+          "pace_secs_per_km": 630
+        },
+        {
+          "avg_hr": 151,
+          "avg_speed_mps": 2.87,
+          "distance": 500.0,
+          "duration": 174.2,
+          "elevation_gain": 17.0,
+          "max_hr": 161,
+          "pace_secs_per_km": 348
+        },
+        {
+          "avg_hr": 145,
+          "avg_speed_mps": 1.588,
+          "distance": 103.2,
+          "duration": 64.0,
+          "elevation_gain": 10.0,
+          "max_hr": 160,
+          "pace_secs_per_km": 630
+        },
+        {
+          "avg_hr": 150,
+          "avg_speed_mps": 2.777,
+          "distance": 500.0,
+          "duration": 180.0,
+          "elevation_gain": 37.0,
+          "max_hr": 161,
+          "pace_secs_per_km": 360
+        },
+        {
+          "avg_hr": 144,
+          "avg_speed_mps": 1.407,
+          "distance": 91.5,
+          "duration": 63.0,
+          "max_hr": 160,
+          "pace_secs_per_km": 711
+        },
+        {
+          "avg_hr": 151,
+          "avg_speed_mps": 2.693,
+          "distance": 500.0,
+          "duration": 185.7,
+          "elevation_gain": 30.0,
+          "max_hr": 164,
+          "pace_secs_per_km": 371
+        },
+        {
+          "avg_hr": 151,
+          "avg_speed_mps": 1.616,
+          "distance": 105.1,
+          "duration": 64.0,
+          "elevation_gain": 8.0,
+          "max_hr": 162,
+          "pace_secs_per_km": 619
+        },
+        {
+          "avg_hr": 157,
+          "avg_speed_mps": 2.577,
+          "distance": 500.0,
+          "duration": 188.0,
+          "elevation_gain": 17.0,
+          "max_hr": 167,
+          "pace_secs_per_km": 388
+        },
+        {
+          "avg_hr": 162,
+          "avg_speed_mps": 1.354,
+          "distance": 25.3,
+          "duration": 18.0,
+          "max_hr": 165,
+          "pace_secs_per_km": 739
+        },
+        {
+          "avg_hr": 161,
+          "avg_speed_mps": 2.597,
+          "distance": 500.0,
+          "duration": 192.6,
+          "elevation_gain": 30.0,
+          "max_hr": 166,
+          "pace_secs_per_km": 385
+        },
+        {
+          "avg_hr": 155,
+          "avg_speed_mps": 1.685,
+          "distance": 109.6,
+          "duration": 64.0,
+          "elevation_gain": 9.0,
+          "max_hr": 165,
+          "pace_secs_per_km": 593
+        },
+        {
+          "avg_hr": 155,
+          "avg_speed_mps": 2.347,
+          "distance": 455.6,
+          "duration": 194.1,
+          "elevation_gain": 34.0,
+          "max_hr": 164,
+          "pace_secs_per_km": 426
+        }
+      ],
+      "start_date_local": "2026-12-22T05:29:57",
+      "type": "Run",
+      "vo2_max": 43.0
+    },
+    {
+      "aerobic_te": 0.3,
+      "avg_cadence": 123,
+      "avg_hr": 117,
+      "avg_pace_secs_per_km": 661,
+      "avg_stride_len": 73.7,
+      "calories": 32,
+      "date": "2026-12-22",
+      "distance": 435.4,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 287,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 1,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25467451597",
+      "max_hr": 131,
+      "moving_time": 286.0,
+      "name": "Surabaya Walking",
+      "raw_type": "walking",
+      "splits": [
+        {
+          "avg_hr": 117,
+          "avg_speed_mps": 1.512,
+          "distance": 435.4,
+          "duration": 286.0,
+          "max_hr": 131,
+          "pace_secs_per_km": 661
+        }
+      ],
+      "start_date_local": "2026-12-22T05:22:10",
+      "type": "Walk"
+    },
+    {
+      "aerobic_te": 0.1,
+      "avg_hr": 86,
+      "calories": 35,
+      "date": "2026-12-21",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 601,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25460345501",
+      "max_hr": 111,
+      "moving_time": 601.3,
+      "name": "Strength",
+      "raw_type": "strength_training",
+      "start_date_local": "2026-12-21T16:03:37",
+      "type": "WeightTraining"
+    },
+    {
       "aerobic_te": 0.4,
       "avg_cadence": 136,
       "avg_hr": 123,
@@ -35489,7 +35806,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-21T08:16:09.362860+00:00",
+  "generated_at": "2026-12-22T08:20:00.887746+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

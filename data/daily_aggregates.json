@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:15:49.420491+00:00",
+  "generated_at": "2026-12-22T08:19:46.277982+00:00",
   "years": {
     "2026": {
       "Hike": {
@@ -1788,6 +1788,15 @@
           "distance": 4271.3701171875,
           "elevation_gain": 150.0,
           "moving_time": 1847.4129791259766
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "25467684081"
+          ],
+          "count": 1,
+          "distance": 4509.9599609375,
+          "elevation_gain": 202.0,
+          "moving_time": 1884.666030883789
         }
       },
       "TrailRun": {
@@ -2688,6 +2697,15 @@
           "distance": 204.7100067138672,
           "elevation_gain": 13.0,
           "moving_time": 118.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "25467451597"
+          ],
+          "count": 1,
+          "distance": 435.4100036621094,
+          "elevation_gain": 0.0,
+          "moving_time": 286.0
         }
       },
       "WeightTraining": {
@@ -3824,6 +3842,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 360.6940002441406
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "25460345501"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 601.333984375
         }
       },
       "Workout": {
