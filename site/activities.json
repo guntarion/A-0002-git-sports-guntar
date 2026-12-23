@@ -1,6 +1,48 @@
 {
   "activities": [
     {
+      "aerobic_te": 0.1,
+      "avg_hr": 97,
+      "calories": 28,
+      "date": "2026-12-23",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 341,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25479061997",
+      "max_hr": 111,
+      "moving_time": 189.6,
+      "name": "Jump Rope",
+      "raw_type": "jump_rope",
+      "start_date_local": "2026-12-23T08:14:47",
+      "type": "jump_rope"
+    },
+    {
       "aerobic_te": 3.3,
       "avg_cadence": 144,
       "avg_ground_contact": 282,
@@ -35806,7 +35848,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-22T08:20:00.887746+00:00",
+  "generated_at": "2026-12-23T08:10:08.915654+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

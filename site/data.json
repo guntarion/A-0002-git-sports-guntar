@@ -3723,6 +3723,13 @@
       "subtype": "running",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 8,
+      "subtype": "jump_rope",
+      "type": "jump_rope",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8049,6 +8056,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 203.24000549316406
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "25479061997"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 189.60000610351562
         }
       },
       "meditation": {
@@ -8115,7 +8131,7 @@
       }
     }
   },
-  "generated_at": "2026-12-22T08:19:46.285288+00:00",
+  "generated_at": "2026-12-23T08:09:51.071352+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",
