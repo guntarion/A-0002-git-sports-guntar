@@ -1,0 +1,126 @@
+{
+  "hr_zones": [
+    {
+      "low_bpm": 57,
+      "seconds": 113,
+      "zone": 1
+    },
+    {
+      "low_bpm": 132,
+      "seconds": 478,
+      "zone": 2
+    },
+    {
+      "low_bpm": 144,
+      "seconds": 794,
+      "zone": 3
+    },
+    {
+      "low_bpm": 156,
+      "seconds": 962,
+      "zone": 4
+    },
+    {
+      "low_bpm": 169,
+      "seconds": 0,
+      "zone": 5
+    }
+  ],
+  "id": "25488507366",
+  "splits": [
+    {
+      "avg_hr": 135,
+      "avg_speed_mps": 2.186,
+      "distance": 790.0,
+      "duration": 354.0,
+      "elevation_gain": 10.0,
+      "max_hr": 144
+    },
+    {
+      "avg_hr": 145,
+      "avg_speed_mps": 2.603,
+      "distance": 40.0,
+      "duration": 15.0,
+      "elevation_gain": 2.0,
+      "max_hr": 147
+    },
+    {
+      "avg_hr": 138,
+      "avg_speed_mps": 1.478,
+      "distance": 70.0,
+      "duration": 45.0,
+      "elevation_gain": 3.0,
+      "max_hr": 147
+    },
+    {
+      "avg_hr": 139,
+      "avg_speed_mps": 3.313,
+      "distance": 50.0,
+      "duration": 15.0,
+      "elevation_gain": 3.0,
+      "max_hr": 143
+    },
+    {
+      "avg_hr": 136,
+      "avg_speed_mps": 1.642,
+      "distance": 70.0,
+      "duration": 45.0,
+      "elevation_gain": 3.0,
+      "max_hr": 146
+    },
+    {
+      "avg_hr": 137,
+      "avg_speed_mps": 3.223,
+      "distance": 50.0,
+      "duration": 15.0,
+      "elevation_gain": 2.0,
+      "max_hr": 142
+    },
+    {
+      "avg_hr": 135,
+      "avg_speed_mps": 1.739,
+      "distance": 80.0,
+      "duration": 45.0,
+      "elevation_gain": 1.0,
+      "max_hr": 143
+    },
+    {
+      "avg_hr": 136,
+      "avg_speed_mps": 3.009,
+      "distance": 50.0,
+      "duration": 15.0,
+      "max_hr": 140
+    },
+    {
+      "avg_hr": 153,
+      "avg_speed_mps": 2.37,
+      "distance": 1420.0,
+      "duration": 600.0,
+      "elevation_gain": 27.0,
+      "max_hr": 162
+    },
+    {
+      "avg_hr": 155,
+      "avg_speed_mps": 2.27,
+      "distance": 1360.0,
+      "duration": 600.0,
+      "elevation_gain": 30.0,
+      "max_hr": 166
+    },
+    {
+      "avg_hr": 158,
+      "avg_speed_mps": 2.187,
+      "distance": 1310.0,
+      "duration": 600.0,
+      "elevation_gain": 18.0,
+      "max_hr": 166
+    },
+    {
+      "avg_hr": 165,
+      "avg_speed_mps": 2.187,
+      "distance": 10.0,
+      "duration": 1.9,
+      "max_hr": 165
+    }
+  ]
+}
