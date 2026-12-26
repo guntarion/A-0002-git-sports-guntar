@@ -1,6 +1,161 @@
 {
   "activities": [
     {
+      "aerobic_te": 0.1,
+      "avg_hr": 88,
+      "calories": 33,
+      "date": "2026-12-26",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 513,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25507131730",
+      "max_hr": 107,
+      "moving_time": 512.9,
+      "name": "Cardio",
+      "raw_type": "indoor_cardio",
+      "start_date_local": "2026-12-26T14:42:02",
+      "type": "Workout"
+    },
+    {
+      "aerobic_te": 0.1,
+      "avg_cadence": 105,
+      "avg_hr": 91,
+      "avg_pace_secs_per_km": 996,
+      "avg_stride_len": 56.84,
+      "calories": 39,
+      "date": "2026-12-26",
+      "distance": 517.1,
+      "elevation_gain": 40.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 515,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25504942439",
+      "max_hr": 108,
+      "moving_time": 507.0,
+      "name": "Wonogiri Walking",
+      "raw_type": "walking",
+      "splits": [
+        {
+          "avg_hr": 91,
+          "avg_speed_mps": 1.004,
+          "distance": 517.1,
+          "duration": 507.0,
+          "elevation_gain": 40.0,
+          "max_hr": 108,
+          "pace_secs_per_km": 996
+        }
+      ],
+      "start_date_local": "2026-12-26T03:54:29",
+      "type": "Walk"
+    },
+    {
+      "aerobic_te": 0.3,
+      "avg_cadence": 96,
+      "avg_hr": 94,
+      "avg_pace_secs_per_km": 838,
+      "avg_stride_len": 74.0,
+      "calories": 42,
+      "date": "2026-12-25",
+      "distance": 552.1,
+      "elevation_gain": 44.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 463,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25500761866",
+      "max_hr": 116,
+      "moving_time": 453.0,
+      "name": "Wonogiri Walking",
+      "raw_type": "walking",
+      "splits": [
+        {
+          "avg_hr": 94,
+          "avg_speed_mps": 1.193,
+          "distance": 552.1,
+          "duration": 453.0,
+          "elevation_gain": 44.0,
+          "max_hr": 116,
+          "pace_secs_per_km": 838
+        }
+      ],
+      "start_date_local": "2026-12-25T17:54:53",
+      "type": "Walk",
+      "vo2_max": 43.0
+    },
+    {
       "aerobic_te": 3.1,
       "avg_cadence": 148,
       "avg_ground_contact": 296,
@@ -36112,7 +36267,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-25T08:26:20.689645+00:00",
+  "generated_at": "2026-12-26T08:01:31.213469+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:26:20.623259+00:00",
+  "generated_at": "2026-12-26T08:01:15.036391+00:00",
   "years": {
     "2026": {
       "Hike": {
@@ -2725,6 +2725,24 @@
           "distance": 435.4100036621094,
           "elevation_gain": 0.0,
           "moving_time": 286.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "25500761866"
+          ],
+          "count": 1,
+          "distance": 552.1099853515625,
+          "elevation_gain": 44.0,
+          "moving_time": 453.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "25504942439"
+          ],
+          "count": 1,
+          "distance": 517.1400146484375,
+          "elevation_gain": 40.0,
+          "moving_time": 507.0
         }
       },
       "WeightTraining": {
@@ -4022,6 +4040,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1865.8809814453125
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "25507131730"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 512.906982421875
         }
       },
       "breathwork": {
