@@ -1,6 +1,118 @@
 {
   "activities": [
     {
+      "aerobic_te": 0.2,
+      "avg_cadence": 94,
+      "avg_hr": 82,
+      "avg_pace_secs_per_km": 877,
+      "avg_stride_len": 72.67,
+      "calories": 37,
+      "date": "2026-12-27",
+      "distance": 779.7,
+      "elevation_gain": 97.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 655,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25515518073",
+      "max_hr": 114,
+      "moving_time": 659.0,
+      "name": "Wonogiri Hiking",
+      "raw_type": "hiking",
+      "splits": [
+        {
+          "avg_hr": 82,
+          "avg_speed_mps": 1.14,
+          "distance": 779.6,
+          "duration": 659.0,
+          "elevation_gain": 97.0,
+          "max_hr": 114,
+          "pace_secs_per_km": 877
+        }
+      ],
+      "start_date_local": "2026-12-27T03:55:47",
+      "type": "Hike"
+    },
+    {
+      "aerobic_te": 0.3,
+      "avg_cadence": 94,
+      "avg_hr": 95,
+      "avg_pace_secs_per_km": 838,
+      "avg_stride_len": 75.85,
+      "calories": 35,
+      "date": "2026-12-26",
+      "distance": 538.8,
+      "elevation_gain": 44.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 432,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 19,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25509457709",
+      "max_hr": 134,
+      "moving_time": 444.0,
+      "name": "Wonogiri Hiking",
+      "raw_type": "hiking",
+      "splits": [
+        {
+          "avg_hr": 95,
+          "avg_speed_mps": 1.193,
+          "distance": 538.9,
+          "duration": 444.0,
+          "elevation_gain": 44.0,
+          "max_hr": 134,
+          "pace_secs_per_km": 838
+        }
+      ],
+      "start_date_local": "2026-12-26T17:58:32",
+      "type": "Hike"
+    },
+    {
       "aerobic_te": 0.1,
       "avg_hr": 88,
       "calories": 33,
@@ -36267,7 +36379,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-26T08:01:31.213469+00:00",
+  "generated_at": "2026-12-27T08:01:47.355614+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",
