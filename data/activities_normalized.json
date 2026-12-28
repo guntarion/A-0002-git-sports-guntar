@@ -10679,5 +10679,27 @@
     "start_date_local": "2026-12-27T03:55:47",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "aerobic_te": 2.6,
+    "avg_cadence": 139,
+    "avg_ground_contact": 367,
+    "avg_hr": 126,
+    "avg_speed_mps": 2.0,
+    "avg_stride_len": 94.64,
+    "avg_vertical_osc": 8.3,
+    "calories": 641,
+    "date": "2026-12-28",
+    "distance": 10150.0,
+    "elevation_gain": 0.0,
+    "id": "25527871606",
+    "max_hr": 159,
+    "moving_time": 5051.178039550781,
+    "name": "Treadmill Running",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-28T07:48:58",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]

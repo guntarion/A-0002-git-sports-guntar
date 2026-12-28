@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:01:31.968500+00:00",
+  "generated_at": "2026-12-28T09:10:22.005329+00:00",
   "years": {
     "2026": {
       "Hike": {
@@ -2023,6 +2023,15 @@
           "distance": 870.47998046875,
           "elevation_gain": 0.0,
           "moving_time": 634.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "25527871606"
+          ],
+          "count": 1,
+          "distance": 10150.0,
+          "elevation_gain": 0.0,
+          "moving_time": 5051.178039550781
         }
       },
       "Walk": {

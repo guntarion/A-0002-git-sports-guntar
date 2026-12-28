@@ -1,6 +1,151 @@
 {
   "activities": [
     {
+      "aerobic_te": 2.6,
+      "avg_cadence": 139,
+      "avg_ground_contact": 367,
+      "avg_hr": 126,
+      "avg_pace_secs_per_km": 500,
+      "avg_stride_len": 94.64,
+      "avg_vertical_osc": 8.3,
+      "calories": 641,
+      "date": "2026-12-28",
+      "distance": 10150.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 3080,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 1577,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 196,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 148,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25527871606",
+      "max_hr": 159,
+      "moving_time": 5051.2,
+      "name": "Treadmill Running",
+      "raw_type": "treadmill_running",
+      "splits": [
+        {
+          "avg_hr": 102,
+          "avg_speed_mps": 2.006,
+          "distance": 1000.0,
+          "duration": 498.6,
+          "max_hr": 113,
+          "pace_secs_per_km": 499
+        },
+        {
+          "avg_hr": 113,
+          "avg_speed_mps": 1.912,
+          "distance": 1000.0,
+          "duration": 523.0,
+          "max_hr": 122,
+          "pace_secs_per_km": 523
+        },
+        {
+          "avg_hr": 121,
+          "avg_speed_mps": 2.003,
+          "distance": 1000.0,
+          "duration": 499.2,
+          "max_hr": 128,
+          "pace_secs_per_km": 499
+        },
+        {
+          "avg_hr": 120,
+          "avg_speed_mps": 2.053,
+          "distance": 1000.0,
+          "duration": 478.0,
+          "max_hr": 126,
+          "pace_secs_per_km": 487
+        },
+        {
+          "avg_hr": 126,
+          "avg_speed_mps": 2.262,
+          "distance": 1000.0,
+          "duration": 442.0,
+          "max_hr": 133,
+          "pace_secs_per_km": 442
+        },
+        {
+          "avg_hr": 131,
+          "avg_speed_mps": 2.225,
+          "distance": 1000.0,
+          "duration": 449.5,
+          "max_hr": 150,
+          "pace_secs_per_km": 449
+        },
+        {
+          "avg_hr": 131,
+          "avg_speed_mps": 2.198,
+          "distance": 1000.0,
+          "duration": 454.0,
+          "max_hr": 138,
+          "pace_secs_per_km": 455
+        },
+        {
+          "avg_hr": 133,
+          "avg_speed_mps": 2.272,
+          "distance": 1000.0,
+          "duration": 434.0,
+          "max_hr": 139,
+          "pace_secs_per_km": 440
+        },
+        {
+          "avg_hr": 136,
+          "avg_speed_mps": 2.273,
+          "distance": 1000.0,
+          "duration": 440.0,
+          "max_hr": 142,
+          "pace_secs_per_km": 440
+        },
+        {
+          "avg_hr": 138,
+          "avg_speed_mps": 2.257,
+          "distance": 1000.0,
+          "duration": 443.0,
+          "max_hr": 145,
+          "pace_secs_per_km": 443
+        },
+        {
+          "avg_hr": 148,
+          "avg_speed_mps": 2.972,
+          "distance": 1000.0,
+          "duration": 331.0,
+          "max_hr": 158,
+          "pace_secs_per_km": 336
+        },
+        {
+          "avg_hr": 158,
+          "avg_speed_mps": 3.118,
+          "distance": 187.1,
+          "duration": 59.0,
+          "max_hr": 159,
+          "pace_secs_per_km": 321
+        }
+      ],
+      "start_date_local": "2026-12-28T07:48:58",
+      "type": "VirtualRun"
+    },
+    {
       "aerobic_te": 0.2,
       "avg_cadence": 94,
       "avg_hr": 82,
@@ -36379,7 +36524,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-27T08:01:47.355614+00:00",
+  "generated_at": "2026-12-28T09:10:39.679029+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",
