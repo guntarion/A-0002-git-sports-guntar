@@ -1,0 +1,56 @@
+{
+  "hr_zones": [
+    {
+      "low_bpm": 57,
+      "seconds": 16,
+      "zone": 1
+    },
+    {
+      "low_bpm": 132,
+      "seconds": 24,
+      "zone": 2
+    },
+    {
+      "low_bpm": 144,
+      "seconds": 86,
+      "zone": 3
+    },
+    {
+      "low_bpm": 156,
+      "seconds": 56,
+      "zone": 4
+    },
+    {
+      "low_bpm": 169,
+      "seconds": 8,
+      "zone": 5
+    }
+  ],
+  "id": "25549785618",
+  "splits": [
+    {
+      "avg_hr": 143,
+      "avg_speed_mps": 3.253,
+      "distance": 211.8,
+      "duration": 61.0,
+      "elevation_gain": 10.0,
+      "max_hr": 157
+    },
+    {
+      "avg_hr": 150,
+      "avg_speed_mps": 1.433,
+      "distance": 89.7,
+      "duration": 62.6,
+      "elevation_gain": 1.0,
+      "max_hr": 158
+    },
+    {
+      "avg_hr": 159,
+      "avg_speed_mps": 3.644,
+      "distance": 231.4,
+      "duration": 63.0,
+      "elevation_gain": 2.0,
+      "max_hr": 170
+    }
+  ]
+}
