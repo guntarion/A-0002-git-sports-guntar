@@ -3828,6 +3828,34 @@
       "subtype": "running",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 17,
+      "subtype": "cycling",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 19,
+      "subtype": "cycling",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 8,
+      "subtype": "jump_rope",
+      "type": "jump_rope",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 9,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4550,6 +4578,16 @@
           "distance": 3190.7999267578125,
           "elevation_gain": 6.0,
           "moving_time": 939.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "25553920030",
+            "25554901914"
+          ],
+          "count": 2,
+          "distance": 1999.9000244140625,
+          "elevation_gain": 37.0,
+          "moving_time": 658.0
         }
       },
       "Run": {
@@ -7773,6 +7811,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 900.4609985351562
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "25562086067"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 901.2069702148438
         }
       },
       "Workout": {
@@ -8273,6 +8320,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 190.36000061035156
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "25561951258"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 340.1600036621094
         }
       },
       "meditation": {
@@ -8339,7 +8395,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T08:53:21.452290+00:00",
+  "generated_at": "2026-12-31T08:51:56.454852+00:00",
   "other_bucket": "OtherSports",
   "repo": "guntarion/A-0002-git-sports-guntar",
   "source": "garmin",

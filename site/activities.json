@@ -1,6 +1,198 @@
 {
   "activities": [
     {
+      "aerobic_te": 0.2,
+      "avg_hr": 87,
+      "calories": 56,
+      "date": "2026-12-31",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 901,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25562086067",
+      "max_hr": 114,
+      "moving_time": 901.2,
+      "name": "Strength",
+      "raw_type": "strength_training",
+      "start_date_local": "2026-12-31T09:16:10",
+      "type": "WeightTraining"
+    },
+    {
+      "aerobic_te": 0.5,
+      "avg_hr": 106,
+      "calories": 68,
+      "date": "2026-12-31",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 650,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25561951258",
+      "max_hr": 121,
+      "moving_time": 340.2,
+      "name": "Jump Rope",
+      "raw_type": "jump_rope",
+      "start_date_local": "2026-12-31T08:46:22",
+      "type": "jump_rope"
+    },
+    {
+      "aerobic_te": 0.1,
+      "avg_hr": 94,
+      "avg_pace_secs_per_km": 342,
+      "calories": 25,
+      "date": "2026-12-30",
+      "distance": 985.9,
+      "elevation_gain": 21.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 338,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25554901914",
+      "max_hr": 108,
+      "moving_time": 330.0,
+      "name": "Sidoarjo Cycling",
+      "raw_type": "cycling",
+      "splits": [
+        {
+          "avg_hr": 94,
+          "avg_speed_mps": 2.92,
+          "distance": 985.9,
+          "duration": 330.0,
+          "elevation_gain": 21.0,
+          "max_hr": 108,
+          "pace_secs_per_km": 342
+        }
+      ],
+      "start_date_local": "2026-12-30T19:10:38",
+      "type": "Ride"
+    },
+    {
+      "aerobic_te": 0.2,
+      "avg_hr": 98,
+      "avg_pace_secs_per_km": 334,
+      "calories": 28,
+      "date": "2026-12-30",
+      "distance": 1014.0,
+      "elevation_gain": 16.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 339,
+          "zone": 1
+        },
+        {
+          "low_bpm": 131,
+          "seconds": 0,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 0,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 0,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 0,
+          "zone": 5
+        }
+      ],
+      "id": "25553920030",
+      "max_hr": 107,
+      "moving_time": 328.0,
+      "name": "Sidoarjo Cycling",
+      "raw_type": "cycling",
+      "splits": [
+        {
+          "avg_hr": 98,
+          "avg_speed_mps": 2.992,
+          "distance": 1014.0,
+          "duration": 328.0,
+          "elevation_gain": 16.0,
+          "max_hr": 107,
+          "pace_secs_per_km": 334
+        }
+      ],
+      "start_date_local": "2026-12-30T17:53:18",
+      "type": "Ride"
+    },
+    {
       "aerobic_te": 1.4,
       "anaerobic_te": 2.2,
       "avg_cadence": 149,
@@ -36891,7 +37083,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2026-12-30T08:53:41.462547+00:00",
+  "generated_at": "2026-12-31T08:52:19.325344+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",
