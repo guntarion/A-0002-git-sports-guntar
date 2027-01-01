@@ -10873,5 +10873,28 @@
     "start_date_local": "2026-12-31T09:16:10",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "aerobic_te": 1.5,
+    "anaerobic_te": 0.4,
+    "avg_cadence": 138,
+    "avg_ground_contact": 366,
+    "avg_hr": 114,
+    "avg_speed_mps": 1.834,
+    "avg_stride_len": 93.57,
+    "avg_vertical_osc": 8.4,
+    "calories": 293,
+    "date": "2027-01-01",
+    "distance": 5050.0,
+    "elevation_gain": 0.0,
+    "id": "25572955638",
+    "max_hr": 130,
+    "moving_time": 2722.22802734375,
+    "name": "Treadmill Running",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2027-01-01T09:20:17",
+    "type": "VirtualRun",
+    "year": 2027
   }
 ]

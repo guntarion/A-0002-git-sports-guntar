@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:51:56.441704+00:00",
+  "generated_at": "2027-01-01T09:08:03.659613+00:00",
   "years": {
     "2026": {
       "Hike": {
@@ -4533,6 +4533,19 @@
           "distance": 154.47999572753906,
           "elevation_gain": 0.0,
           "moving_time": 117.0
+        }
+      }
+    },
+    "2027": {
+      "VirtualRun": {
+        "2027-01-01": {
+          "activity_ids": [
+            "25572955638"
+          ],
+          "count": 1,
+          "distance": 5050.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2722.22802734375
         }
       }
     }
