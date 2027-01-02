@@ -1,6 +1,179 @@
 {
   "activities": [
     {
+      "aerobic_te": 3.3,
+      "avg_cadence": 153,
+      "avg_ground_contact": 284,
+      "avg_hr": 150,
+      "avg_pace_secs_per_km": 422,
+      "avg_stride_len": 89.69,
+      "avg_vertical_osc": 8.3,
+      "calories": 347,
+      "date": "2027-01-02",
+      "distance": 4382.4,
+      "elevation_gain": 197.0,
+      "hr_zones": [
+        {
+          "low_bpm": 57,
+          "seconds": 143,
+          "zone": 1
+        },
+        {
+          "low_bpm": 132,
+          "seconds": 428,
+          "zone": 2
+        },
+        {
+          "low_bpm": 144,
+          "seconds": 371,
+          "zone": 3
+        },
+        {
+          "low_bpm": 156,
+          "seconds": 821,
+          "zone": 4
+        },
+        {
+          "low_bpm": 169,
+          "seconds": 81,
+          "zone": 5
+        }
+      ],
+      "id": "25582139662",
+      "max_hr": 173,
+      "moving_time": 1843.9,
+      "name": "Sidoarjo Running",
+      "raw_type": "running",
+      "splits": [
+        {
+          "avg_hr": 131,
+          "avg_speed_mps": 2.228,
+          "distance": 802.1,
+          "duration": 360.0,
+          "elevation_gain": 29.0,
+          "max_hr": 145,
+          "pace_secs_per_km": 449
+        },
+        {
+          "avg_hr": 146,
+          "avg_speed_mps": 3.052,
+          "distance": 45.8,
+          "duration": 15.0,
+          "elevation_gain": 2.0,
+          "max_hr": 148,
+          "pace_secs_per_km": 328
+        },
+        {
+          "avg_hr": 144,
+          "avg_speed_mps": 2.371,
+          "distance": 106.7,
+          "duration": 45.0,
+          "elevation_gain": 4.0,
+          "max_hr": 148,
+          "pace_secs_per_km": 422
+        },
+        {
+          "avg_hr": 151,
+          "avg_speed_mps": 2.813,
+          "distance": 42.2,
+          "duration": 15.0,
+          "max_hr": 152,
+          "pace_secs_per_km": 355
+        },
+        {
+          "avg_hr": 148,
+          "avg_speed_mps": 2.329,
+          "distance": 104.8,
+          "duration": 45.0,
+          "elevation_gain": 5.0,
+          "max_hr": 152,
+          "pace_secs_per_km": 429
+        },
+        {
+          "avg_hr": 145,
+          "avg_speed_mps": 2.753,
+          "distance": 41.3,
+          "duration": 15.0,
+          "elevation_gain": 6.6,
+          "max_hr": 148,
+          "pace_secs_per_km": 363
+        },
+        {
+          "avg_hr": 141,
+          "avg_speed_mps": 2.062,
+          "distance": 92.8,
+          "duration": 45.0,
+          "elevation_gain": 6.0,
+          "max_hr": 149,
+          "pace_secs_per_km": 485
+        },
+        {
+          "avg_hr": 144,
+          "avg_speed_mps": 2.616,
+          "distance": 39.2,
+          "duration": 15.0,
+          "max_hr": 146,
+          "pace_secs_per_km": 382
+        },
+        {
+          "avg_hr": 150,
+          "avg_speed_mps": 2.514,
+          "distance": 1000.0,
+          "duration": 396.0,
+          "elevation_gain": 53.0,
+          "max_hr": 160,
+          "pace_secs_per_km": 398
+        },
+        {
+          "avg_hr": 160,
+          "avg_speed_mps": 2.486,
+          "distance": 502.9,
+          "duration": 202.0,
+          "elevation_gain": 20.0,
+          "max_hr": 163,
+          "pace_secs_per_km": 402
+        },
+        {
+          "avg_hr": 141,
+          "avg_speed_mps": 1.457,
+          "distance": 131.2,
+          "duration": 89.0,
+          "elevation_gain": 20.0,
+          "max_hr": 162,
+          "pace_secs_per_km": 686
+        },
+        {
+          "avg_hr": 158,
+          "avg_speed_mps": 2.428,
+          "distance": 1000.0,
+          "duration": 411.9,
+          "elevation_gain": 45.0,
+          "max_hr": 166,
+          "pace_secs_per_km": 412
+        },
+        {
+          "avg_hr": 168,
+          "avg_speed_mps": 2.48,
+          "distance": 466.6,
+          "duration": 188.0,
+          "elevation_gain": 13.0,
+          "max_hr": 173,
+          "pace_secs_per_km": 403
+        },
+        {
+          "avg_hr": 169,
+          "avg_speed_mps": 2.12,
+          "distance": 6.8,
+          "duration": 2.0,
+          "max_hr": 170,
+          "pace_secs_per_km": 472
+        }
+      ],
+      "start_date_local": "2027-01-02T07:02:24",
+      "type": "Run",
+      "vo2_max": 43.0
+    },
+    {
       "aerobic_te": 1.5,
       "anaerobic_te": 0.4,
       "avg_cadence": 138,
@@ -37181,7 +37354,7 @@
       "type": "WeightTraining"
     }
   ],
-  "generated_at": "2027-01-01T09:08:19.288654+00:00",
+  "generated_at": "2027-01-02T08:43:20.278008+00:00",
   "source": "garmin",
   "units": {
     "distance": "km",

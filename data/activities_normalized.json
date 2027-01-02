@@ -10896,5 +10896,28 @@
     "start_date_local": "2027-01-01T09:20:17",
     "type": "VirtualRun",
     "year": 2027
+  },
+  {
+    "aerobic_te": 3.3,
+    "avg_cadence": 153,
+    "avg_ground_contact": 284,
+    "avg_hr": 150,
+    "avg_speed_mps": 2.371,
+    "avg_stride_len": 89.69,
+    "avg_vertical_osc": 8.3,
+    "calories": 347,
+    "date": "2027-01-02",
+    "distance": 4382.3798828125,
+    "elevation_gain": 197.0,
+    "id": "25582139662",
+    "max_hr": 173,
+    "moving_time": 1843.9020080566406,
+    "name": "Sidoarjo Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2027-01-02T07:02:24",
+    "type": "Run",
+    "vo2_max": 43.0,
+    "year": 2027
   }
 ]
